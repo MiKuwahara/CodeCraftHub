@@ -44,6 +44,7 @@ This project is a **User Management Service** built with Node.js, Express, and M
 | Middleware | CORS, body-parser |
 | Testing Tools | Postman, curl |
 | AI Assistance | ChatGPT |
+| Containerization | Docker |
 
 ---
 
@@ -63,28 +64,26 @@ $ git clone https://github.com/<"username">/<"repo-name">.git
 $ cd <repo-name>
 ```
 
-### 3. Install dependencies
 
-```sh
-$ npm install
-```
-
-This command will install all the dependencies listed in the package.json.
-
-### Create .env file in the root (project) with the following info 
+### 3. Create .env file in the root (project) with the following info 
 ```
 PORT = 5000
 MONGO_URI = <your-mongodb-connection-string>
 JWT_SECRET = <your-secret-key>
 ```
-
-### Start the application
+### 4. Build and start containers
 
 ```sh
-$ npm start
+$ docker-compose build
+$ docker-compose up
 ```
 
 This will start the server on port 5000 as well as connect to MongoDB. Now, you can test your API endpoints.
+### 5. Stop the containers
+Open another terminal and type the following command:
+```sh
+$ docker-compose down
+```
 
 ---
 
@@ -144,3 +143,4 @@ IBM Generative AI: Elevate Your Software Development Career
 
 ## 🔹 License
 This project is for **educational and portfolio purposes.**
+
